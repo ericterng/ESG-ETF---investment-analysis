@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data / generated artifacts
+data/
+outputs/
+*.csv
+*.xlsx
+*.xls
+
+# Drafts / internal course notes not intended for public portfolio repo
+analysis.ipynb
+analysis_v2.ipynb
+analysis_v2_fixed.ipynb
+*.docx
+金融科技proposal.pdf
+金融科技_model1docx.pdf
+組員報告.docx
+
+# Office temporary files
+~$*
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
