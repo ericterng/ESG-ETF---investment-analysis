@@ -1,6 +1,8 @@
-# ESG ETF Investment Advisory Analysis
+# ESG ETF Investment Analysis
 
-Course project for a FinTech class. This project compares ESG and non-ESG ETFs with machine learning, technical indicators, risk metrics, and statistical testing, then uses the results as the analytical base for an ESG investment advisory concept.
+Award-recognized FinTech course project comparing ESG and non-ESG ETFs with financial machine learning, technical indicators, backtesting, and statistical testing.
+
+This project received a NT$2,000 project award from the Securities and Futures Institute (SFI, 證券暨期貨市場發展基金會).
 
 ## Project Overview
 
@@ -16,19 +18,28 @@ The core analysis uses:
 - Backtesting metrics including Sharpe ratio and Buy & Hold comparison
 - Statistical tests for return and volatility differences
 
+## Example Results
+
+![Taiwan Sharpe Ratio Comparison](figures/taiwan_sharpe_comparison.png)
+
+![Feature Importance](figures/feature_importance.png)
+
 ## Repository Contents
 
 | File | Description |
 | --- | --- |
-| `analysis_v3.ipynb` | Main reproducible notebook for the ESG vs non-ESG ETF model comparison |
-| `第五組_投影片.pptx` | Final presentation deck |
-| `Model1.pdf` | Model 1 research framework and findings |
+| `esg_etf_analysis.ipynb` | Main reproducible notebook for the ESG vs non-ESG ETF model comparison |
+| `docs/final-presentation.pdf` | Final presentation deck exported as a GitHub-friendly PDF |
+| `docs/final-presentation-group5.pptx` | Final presentation deck |
+| `docs/model-framework.pdf` | Model 1 research framework and findings |
+| `figures/` | Exported result figures used in this README |
+| `requirements.txt` | Python dependencies |
 
 Internal notes, proposal drafts, raw recordings, and older experimental notebooks are intentionally excluded from the public GitHub version to keep the portfolio project focused.
 
 ## Main Notebook
 
-Open `analysis_v3.ipynb` to reproduce the main workflow:
+Open `esg_etf_analysis.ipynb` to reproduce the main workflow:
 
 1. Download ETF and market data.
 2. Engineer technical, risk, macro, and lagged features.
@@ -52,10 +63,6 @@ Open `analysis_v3.ipynb` to reproduce the main workflow:
 - Feature importance suggests that lagged returns, Bollinger Band position, RSI, MACD, and VIX-related signals are useful for explaining model decisions.
 - The analysis highlights the difference between prediction accuracy and investment performance: a model can have modest classification accuracy while still producing useful risk-adjusted trading signals.
 
-## Recognition
-
-This final project received a NT$2,000 project award from the Securities and Futures Institute (SFI, 證券暨期貨市場發展基金會).
-
 ## Environment
 
 Install the Python dependencies:
@@ -67,18 +74,14 @@ pip install -r requirements.txt
 Then open the notebook:
 
 ```bash
-jupyter notebook analysis_v3.ipynb
+jupyter notebook esg_etf_analysis.ipynb
 ```
 
 ## CV Summary
 
 Suggested CV bullet:
 
-> Built an ESG ETF investment analysis project using Python, `yfinance`, scikit-learn, technical indicators, triple-barrier classification, and backtesting to compare ESG and non-ESG ETFs across U.S. and Taiwan markets.
-
-Optional version with recognition:
-
-> Built an award-recognized ESG ETF investment analysis project using Python, `yfinance`, scikit-learn, technical indicators, triple-barrier classification, and backtesting; received a NT$2,000 project award from the Securities and Futures Institute.
+> Built an award-recognized ESG ETF investment analysis project using Python, `yfinance`, scikit-learn, technical indicators, triple-barrier classification, and backtesting to compare ESG and non-ESG ETFs across U.S. and Taiwan markets; received a NT$2,000 project award from the Securities and Futures Institute.
 
 ## Notes
 
